@@ -1,16 +1,11 @@
 ---
 layout: page
-title: About me
-subtitle: Why you'd want to go on a date with me
+title: Sobre mí
+subtitle: Filología, pensamiento contemporáneo y crítica tecnológica
 ---
 
-My name is Inigo Montoya. I have the following qualities:
+Soy Ramón Troncoso Pérez, filólogo y analista crítico. Escribo sobre filosofía, tecnología, comunicación, sociopolítica y pensamiento contemporáneo, atendiendo tanto a la forma del lenguaje como a las tensiones del presente.
 
-- I rock a great mustache
-- I'm extremely loyal to my family
+Este espacio reúne mis ensayos y reflexiones en un archivo propio, con continuidad y control directo, lejos de la fragmentación y la prisa de las plataformas comerciales.
 
-What else do you need?
-
-### My story
-
-To be honest, I'm having some trouble remembering right now, so why don't you just watch [my movie](https://en.wikipedia.org/wiki/The_Princess_Bride_%28film%29) and it will answer **all** your questions.
+Cada texto busca ofrecer contexto crítico, claridad conceptual y un examen detenido de los procesos que configuran nuestro tiempo.
