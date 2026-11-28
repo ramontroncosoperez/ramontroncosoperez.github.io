@@ -20,11 +20,10 @@ author: Ramón Troncoso Pérez
 ###############################################
 
 navbar-links:
-  About Me: "aboutme"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-  Author's home: "https://deanattali.com"
+  Sobre mí: "aboutme"
+  Archivo académico:
+    - Academia.edu: https://uab.academia.edu/RamonTroncosoPerez
+  Author's home: https://www.linkedin.com/in/ramontroncosoperez/
 
 ################
 # --- Logo --- #
