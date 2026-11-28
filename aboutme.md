@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Sobre mí
-subtitle: Filología, pensamiento contemporáneo y crítica tecnológica
+subtitle: La palabra, la historia y el rigor del matiz
 ---
 
 Soy Ramón Troncoso Pérez, filólogo y analista crítico. Escribo sobre filosofía, tecnología, comunicación, sociopolítica y pensamiento contemporáneo, atendiendo tanto a la forma del lenguaje como a las tensiones del presente.
