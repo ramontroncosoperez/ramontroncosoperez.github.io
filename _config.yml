@@ -21,7 +21,7 @@ author: Ramón Troncoso Pérez
 
 navbar-links:
   Sobre mí: "aboutme"
-  Archivo académico: https://uab.academia.edu/RamonTroncosoPerez
+  Archivo académico: "https://uab.academia.edu/RamonTroncosoPerez"
 
 ################
 # --- Logo --- #
