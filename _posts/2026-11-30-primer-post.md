@@ -2,10 +2,10 @@
 layout: post
 title: "La Pirámide Algorítmica: La Construcción Silenciosa que Nos Excede"
 subtitle: "Análisis crítico de la inteligencia artificial como proyecto civilizatorio. El costo económico, social y cognitivo de la aceleración tecnológica y el modelo neoliberal."
-cover-img: /assets/img/piramide-algoritmica.jpeg
+
 ---
 
-
+![La Pirámide Algorítmica](/assets/img/piramide-algoritmica.jpeg)
 
 Hay algo en el aire de nuestro tiempo que recuerda a los grandes momentos en que una civilización decide levantar una obra que la excede. No porque alguien lo ordene desde un trono visible, sino porque una lógica colectiva —económica, técnica y cultural— empuja a millones de personas hacia un mismo lugar, como si un guion previo estuviera dictando los pasos. Hoy ese guion tiene forma algorítmica. Y cada día, sin darnos mucha cuenta, se está construyendo una estructura monumental cuya escala apenas logramos intuir.
 
