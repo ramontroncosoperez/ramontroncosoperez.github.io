@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Primer cuaderno"
-subtitle: "Nota inaugural"
+title: "La Pirámide Algorítmica: La Construcción Silenciosa que Nos Excede"
+subtitle: "Análisis crítico de la inteligencia artificial como proyecto civilizatorio. El costo económico, social y cognitivo de la aceleración tecnológica y el modelo neoliberal."
 ---
 
-La Pirámide Algorítmica: La Construcción Silenciosa que Nos Excede.
+
 
 Análisis crítico de la inteligencia artificial como proyecto civilizatorio. 
 
