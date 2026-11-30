@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "	La Pirámide Algorítmica: La Construcción Silenciosa que Nos Excede"
+title: "La Pirámide Algorítmica: La Construcción Silenciosa que Nos Excede"
 subtitle: "Análisis crítico de la inteligencia artificial como proyecto civilizatorio. El costo económico, social y cognitivo de la aceleración tecnológica y el modelo neoliberal."
+cover-img: /assets/img/piramide-algoritmica.jpg
 ---
 
 
