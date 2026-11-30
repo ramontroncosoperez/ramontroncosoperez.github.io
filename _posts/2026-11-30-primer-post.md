@@ -5,14 +5,6 @@ subtitle: "Análisis crítico de la inteligencia artificial como proyecto civili
 ---
 
 
-
-Análisis crítico de la inteligencia artificial como proyecto civilizatorio. 
-
-El costo económico, social y cognitivo de la aceleración tecnológica y el modelo neoliberal.
-
-
-
-
 Hay algo en el aire de nuestro tiempo que recuerda a los grandes momentos en que una civilización decide levantar una obra que la excede. No porque alguien lo ordene desde un trono visible, sino porque una lógica colectiva —económica, técnica y cultural— empuja a millones de personas hacia un mismo lugar, como si un guion previo estuviera dictando los pasos. Hoy ese guion tiene forma algorítmica. Y cada día, sin darnos mucha cuenta, se está construyendo una estructura monumental cuya escala apenas logramos intuir.
 
 No es un edificio ni una máquina concreta. Es un sistema en expansión que reorganiza la vida social. Una red de modelos, plataformas, centros de datos, cables submarinos, servidores, actualizaciones continuas, ajustes de seguridad, corpus interminables de texto, imágenes y registros. Todo lo que hoy llamamos inteligencia artificial —en cualquiera de sus versiones, desde los sistemas que recomiendan videos hasta los modelos avanzados que pretenden razonar o planear— forma parte de un ensamblaje creciente que ya funciona como un organismo. Un organismo diseñado para aprender y optimizar, y cuyo propósito explícito es abarcar cada vez más ámbitos de la realidad humana.
